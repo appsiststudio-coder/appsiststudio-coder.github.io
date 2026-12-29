@@ -28364,7 +28364,7 @@ if(!n.dx)J.cE(l,"coins",m.w)
 J.cE(l,"progress",m.ll())
 J.cE(l,"avatar",m.go)
 J.cE(l,"updated_at",new A.b6(Date.now(),0,!1).cO().w1())
-if($.a00)J.cE(l,"app_build",2)
+if($.a00)J.cE(l,"app_build",4)
 if($.a00)J.cE(l,"platform",A.b4S())
 j=t.N
 j=A.cg(g.a.b,j,j)
@@ -29233,7 +29233,7 @@ break
 case 6:case 1:return A.n(q,r)
 case 2:return A.m(o.at(-1),r)}})
 return A.o($async$I6,r)},
-b9B(){return A.P(["player_id",$.a2().e,"app_build",2,"app_version","1.0.0","platform",A.b4S()],t.N,t.X)},
+b9B(){return A.P(["player_id",$.a2().e,"app_build",4,"app_version","1.0.0","platform",A.b4S()],t.N,t.X)},
 Sb:function Sb(a,b,c,d,e,f){var _=this
 _.a=a
 _.b=b
@@ -30499,7 +30499,7 @@ break
 case 7:s=8
 return A.f(A.I5(),$async$Rx)
 case 8:case 6:o=c
-case 4:case 9:if(o!=null)p=o.d||2<o.a
+case 4:case 9:if(o!=null)p=o.d||4<o.a
 else p=!1
 if(!p){s=10
 break}if(a.e==null){s=1
@@ -30515,7 +30515,7 @@ return A.o($async$Rx,r)},
 RA(a){var s=0,r=A.p(t.H),q,p,o,n,m
 var $async$RA=A.q(function(b,c){if(b===1)return A.m(c,r)
 for(;;)switch(s){case 0:m=$.p8
-if(m==null||2>=m.b){s=1
+if(m==null||4>=m.b){s=1
 break}s=3
 return A.f(A.l9(),$async$RA)
 case 3:p=c
