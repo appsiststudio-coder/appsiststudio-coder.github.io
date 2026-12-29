@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6LXMLYKWJ3.com.footiq.footiq"],
+        "components": [
+          { "/": "/davet/", "?": { "oda": "?*" }, "comment": "Maç odası daveti" },
+          { "/": "/footiq/", "?": { "oda": "?*" }, "comment": "Eski davet adresi (pages.dev)" }
+        ]
+      }
+    ]
+  }
+}
