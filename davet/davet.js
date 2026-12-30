@@ -18,11 +18,11 @@
     roomTitle: 'Arkadaşın seni maça çağırıyor',
     roomLead: 'Tarayıcıda açılır, indirme yok. Oda 10 dakika açık kalır.',
     roomLabel: 'Oda kodu', roomPlay: 'MAÇA KATIL',
-    roomNote: 'İlk kez mi geliyorsun? Tanıtımı atla, HEMEN OYNA\'ya dokun ve adını yaz. Oda kendiliğinden açılır.',
-    invTitle: 'Arkadaşın seni FootIQ\'ya davet etti',
-    invLead: 'Önce hesap aç, sonra bu kodu gir. İkiniz de 500 coin alın.',
-    invLabel: 'Davet kodu', invPlay: 'OYUNU AÇ',
-    invNote: 'Kodu gireceğin yer: Arkadaşınla Oyna ekranında "Davet Et, Kazan". Misafirken girersen arkadaşın coin alamaz.',
+    roomNote: 'İlk kez mi geliyorsun? HEMEN OYNA\'ya dokun, oda kendiliğinden açılır.',
+    invTitle: 'Arkadaşın seni FootIQ\'ya çağırıyor',
+    invLead: 'Oyunu aç, arkadaş olun, birlikte oynayın. Tarayıcıda açılır, indirme yok.',
+    invLabel: 'Arkadaş kodu', invPlay: 'OYUNU AÇ',
+    invNote: 'İlk oyunundan sonra arkadaşının kodu hazır gelir, EKLE\'ye dokunman yeter. Kod gelmezse Profil > Arkadaşlar\'a yaz.',
     copy: 'Kopyalamak için dokun', copied: 'Kopyalandı',
     copyFail: 'Kopyalanamadı, kodu elle yaz',
     badLead: 'Bu davet bağlantısında kod eksik ya da hatalı. Arkadaşından yeniden iste.', page: 'FootIQ: Futbol Bilgi Yarışması',
@@ -34,11 +34,11 @@
     roomTitle: 'Your friend challenged you to a match',
     roomLead: 'Plays in your browser, no download. The room stays open for 10 minutes.',
     roomLabel: 'Room code', roomPlay: 'JOIN THE MATCH',
-    roomNote: 'First time here? Skip the intro, tap PLAY NOW and enter your name. The room opens by itself.',
+    roomNote: 'First time here? Tap PLAY NOW and the room opens by itself.',
     invTitle: 'Your friend invited you to FootIQ',
-    invLead: 'Create an account first, then enter this code. You both get 500 coins.',
-    invLabel: 'Invite code', invPlay: 'OPEN THE GAME',
-    invNote: 'Where to enter it: "Invite & Earn" on the Play with a Friend screen. If you enter it as a guest, your friend gets no coins.',
+    invLead: 'Open the game, become friends and play together. Plays in your browser, no download.',
+    invLabel: 'Friend code', invPlay: 'OPEN THE GAME',
+    invNote: 'After your first game the code is filled in for you, just tap ADD. If it isn\'t, enter it under Profile > Friends.',
     copy: 'Tap to copy', copied: 'Copied',
     copyFail: 'Couldn\'t copy, type the code instead',
     badLead: 'The code in this invite link is missing or wrong. Ask your friend to send it again.', page: 'FootIQ: Football Quiz',
@@ -57,7 +57,7 @@
   text('title', kind ? T[kind + 'Title'] : T.title);
   text('lead', kind ? T[kind + 'Lead'] : asked ? T.badLead : T.lead);
   text('play', kind ? T[kind + 'Play'] : T.play);
-  $('play').href = GAME + (room ? '?oda=' + room : '');
+  $('play').href = GAME + (room ? '?oda=' + room : invite ? '?davet=' + invite : '');
   if (!kind) return;
 
   // Oda bağlantısında asıl iş maça katılmak: düğme önce, kod altta küçük durur.
